@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+psycopg2-binary
+chromadb
+sentence-transformers
+google-generativeai
+python-dotenv
+requests
+rasterio
+netcdf4
+scipy
+# Add specific versions for torch and transformers to ensure compatibility
+torch>=2.1.0
+transformers>=4.30.0
+ftputil

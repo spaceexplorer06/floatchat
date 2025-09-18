@@ -1,0 +1,28 @@
+# Env files
+backend/.env
+.env
+
+# Flutter
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS-specific
+.DS_Store
+Thumbs.db
