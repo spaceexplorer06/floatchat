@@ -12,8 +12,9 @@ class DataExplorerPage extends StatefulWidget {
 class _DataExplorerPageState extends State<DataExplorerPage> {
   List<ArgoFloat> _argoFloats = [];
   bool _isLoading = true;
-  final String _backendBaseUrl = 'http://127.0.0.1:8000'; // Match chat_page
-
+  // IMPORTANT: This URL must match the one in chat_page.dart
+  // Use 'http://10.0.2.2:8000' for Android Emulator.
+  final String _backendBaseUrl = 'http://10.0.2.2:8000';
   // Filters
   String _selectedVariable = "Temperature";
   String _selectedRegion = "Bay of Bengal";

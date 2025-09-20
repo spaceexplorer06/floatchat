@@ -12,9 +12,9 @@ class _ChatPageState extends State<ChatPage> {
   // --- Configuration ---
   // IMPORTANT: Replace with the correct IP address for your backend.
   // - If running the Flutter app on the same PC (web/desktop): use 'localhost' or '127.0.0.1'
-  // - If running on an Android Emulator: use '10.0.2.2'
-  // - If running on a physical phone: use your computer's local network IP (e.g., '192.168.1.10')
-  final String _backendBaseUrl = 'http://127.0.0.1:8000';
+  // - If running on an Android Emulator (the default for development): use '10.0.2.2'
+  // - If running on a physical phone on the same Wi-Fi: use your computer's local network IP (e.g., '192.168.1.10')
+  final String _backendBaseUrl = 'http://10.0.2.2:8000';
 
   final TextEditingController _messageController = TextEditingController();
   final ScrollController _scrollController = ScrollController();
